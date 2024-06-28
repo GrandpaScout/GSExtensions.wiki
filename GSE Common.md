@@ -34,8 +34,8 @@ The table passed in to this function contains the internal data of this enum whi
 an enum proxy that uses the internal data as reference.
 
 Enums come with support for [<samp>pairs()</samp>][lua/pairs] and [<samp>ipairs()</samp>][lua/ipairs] built-in as they
-supply custom-built iterators for those functions to use. ([<samp>.enum_next()</samp>](#function-enum-next) and
-[<samp>.enum_iter()</samp>](#function-enum-iter))
+supply custom-built iterators for those functions to use. ([<samp>.enum_next()</samp>](#function-enum_next) and
+[<samp>.enum_iter()</samp>](#function-enum_iter))
 
 &nbsp;
 ## `FUNCTION` <samp>enumcopy</samp>
