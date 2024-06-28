@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> This extension requires [**<samp>GSECommon</samp>**](./GSE-Common.md) to function!
+> This extension requires [**<samp>GSECommon</samp>**](./GSE-Common) to function!
 
 # <samp>Globals</samp>
 

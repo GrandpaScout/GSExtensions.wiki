@@ -4,7 +4,7 @@
 [figura/keybindapi.fromvanilla]: https://wiki.figuramc.org/globals/Keybinds/Keybinds#fromVanilla
 
 > [!IMPORTANT]  
-> This extension requires [**<samp>GSECommon</samp>**](./GSE-Common.md) to function!
+> This extension requires [**<samp>GSECommon</samp>**](./GSE-Common) to function!
 
 # <samp>Globals</samp>
 
