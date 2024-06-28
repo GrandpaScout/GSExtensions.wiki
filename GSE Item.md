@@ -1,5 +1,5 @@
-[types/true]: ./Doc%20Reference.md#true
-[types/false]: ./Doc%20Reference.md#false
+[types/true]: ./Doc-Reference.md#true
+[types/false]: ./Doc-Reference.md#false
 
 # <samp>Globals</samp>
 

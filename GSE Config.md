@@ -1,5 +1,5 @@
-[types/novalue]: ./Doc%20Reference.md#no-value
-[types/nil]: ./Doc%20Reference.md#nil
+[types/novalue]: ./Doc-Reference.md#no-value
+[types/nil]: ./Doc-Reference.md#nil
 
 # <samp>ConfigAPI</samp>
 

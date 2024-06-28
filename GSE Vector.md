@@ -1,11 +1,11 @@
 [figura/vectors.vec2]: https://wiki.figuramc.org/globals/Vectors#vec2
 [figura/vectors.vec3]: https://wiki.figuramc.org/globals/Vectors#vec3
 [figura/vectors.vec4]: https://wiki.figuramc.org/globals/Vectors#vec4
-[types/nil]: ./Doc%20Reference.md#nil
-[types/false]: ./Doc%20Reference.md#false
+[types/nil]: ./Doc-Reference.md#nil
+[types/false]: ./Doc-Reference.md#false
 
 > [!IMPORTANT]  
-> This extension requires [**<samp>GSECommon</samp>**](./GSE%20Common.md) to function!
+> This extension requires [**<samp>GSECommon</samp>**](./GSE-Common.md) to function!
 
 # <samp>Globals</samp>
 

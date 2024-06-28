@@ -1,7 +1,7 @@
-[types/true]: ./Doc%20Reference.md#true
-[types/string]: ./Doc%20Reference.md#string
-[types/table]: ./Doc%20Reference.md#table
-[types/function]: ./Doc%20Reference.md#function
+[types/true]: ./Doc-Reference.md#true
+[types/string]: ./Doc-Reference.md#string
+[types/table]: ./Doc-Reference.md#table
+[types/function]: ./Doc-Reference.md#function
 
 # <samp>Globals</samp>
 
