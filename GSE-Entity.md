@@ -242,7 +242,7 @@ Gets the velocity of this entity relative to its body rotation.
 &nbsp;
 ## `METHOD` <samp>getHandItem</samp>
 ```ruby
-method(hand: "LEFT" | "RIGHT"): Vector3
+method(hand: "LEFT" | "RIGHT"): ItemStack
 ```
 > <samp><table><thead><tr>
 > <th>ARGUMENTS</th>
