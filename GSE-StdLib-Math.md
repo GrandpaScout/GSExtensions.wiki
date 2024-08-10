@@ -133,7 +133,7 @@ If you want both the integral part and fractional part of a number, see [<samp>m
 If you just want the fractional part, see [<samp>math.frac()</samp>](#function-frac).
 
 &nbsp;
-## `FUNCTION` <samp>trunc</samp>
+## `FUNCTION` <samp>frac</samp>
 ```ruby
 pure function(x: Number): Number
 ```
@@ -367,6 +367,7 @@ pure function(x: Number, bits: Integer): Integer
 > </tr></thead><tbody><tr>
 > <th>Properties</th>
 > <td></td>
+> <td></td>
 > </tr><tr>
 > <th>Description</th>
 > <td>The number to convert.</td>
@@ -386,6 +387,7 @@ pure function(x: Number, bits: Integer): Integer
 > <th>bits</th>
 > </tr></thead><tbody><tr>
 > <th>Properties</th>
+> <td></td>
 > <td></td>
 > </tr><tr>
 > <th>Description</th>
